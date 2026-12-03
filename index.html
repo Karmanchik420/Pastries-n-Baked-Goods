@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pastries & Baked Goods</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Condensed:ital,wght@0,1..1000;1,1..1000&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <h1>&#x2726; Pastries & Baked Goods &#x2726; </h1>
+    </header>
+    <main class="container">
+        <div class="filters">
+            <div class="calorie-filter">
+            <p>Калорії у порції</p>
+            <div class="range-slider">
+                <input type="range" min="0" max="1000" value="200">
+                <input type="range" min="0" max="1000" value="800">
+            </div>
+            <p>Від 200 до 800 калорій</p> 
+            </div>
+            <div class="type-filter">
+                <input type="radio" id="cake" name="type" value="Торт">
+                <label for="cake">Торт</label>
+                <input type="radio" id="pie" name="type" value="Пиріг">
+                <label for="pie">Пиріг</label>
+                <input type="radio" id="cookies" name="type" value="Печиво">
+                <label for="cookies">Печиво</label>
+                <input type="radio" id="rolls" name="type" value="Булочки">
+                <label for="rolls">Булочки</label>
+                <input type="radio" id="cupcake" name="type" value="Кекс">
+                <label for="cupcake">Кекс</label>
+                <input type="radio" id="reset" name="type" value="Скинути фільтри" checked>
+                <label for="reset">Скинути фільтри</label>
+            </div>
+        </div>
+        <div class="card cake">
+            <img src="https://www.rhubarbandlavender.com/wp-content/uploads/2026/05/IMG_5351-768x996.jpg" alt="Meadowsweet Cream Cake">
+            <div class="pastry-type">
+                <p>
+                    Торт:
+                </p>
+                <p>
+                    Вершковий з лабазником
+                </p>
+            </div>
+            <div class="calories">
+                    586
+            </div>
+        </div>
+        <div class="card cookies">
+            <img src="https://www.rhubarbandlavender.com/wp-content/uploads/2026/09/IMG_6605-768x768.jpg" alt="Chewy Pumpkin Cookies with Brown Butter Frosting">
+            <div class="pastry-type">
+                <p>
+                    Печиво:
+                </p>
+                <p>
+                    Гарбузове з кремом з топленого масла
+                </p>
+            </div>
+            <div class="calories">
+                449
+            </div>
+        </div>
+        <div class="card cookies">
+            <img src="https://www.rhubarbandlavender.com/wp-content/uploads/2026/11/IMG_7193-768x768.jpg" alt="Brown Buttered Rum Shortbread">
+            <div class="pastry-type">
+                <p>
+                    Печиво:
+                </p>
+                <p>
+                    Пісочне з ромом і топленим маслом
+                </p>
+            </div>
+            <div class="calories">
+                143
+            </div>
+        </div>
+        <div class="card pie">
+            <img src="https://www.rhubarbandlavender.com/wp-content/uploads/2026/02/IMG_4595-1-768x996.webp" alt="Caramelized Banana Coffee Cake">
+            <div class="pastry-type">
+                <p>
+                    Пиріг:
+                </p>
+                <p>
+                    Карамелізований банан і кава
+                </p>
+            </div>
+            <div class="calories">
+                535
+            </div>
+        </div>
+        <div class="card cupcake">
+            <img src="https://www.rhubarbandlavender.com/wp-content/uploads/2025/09/IMG_2959-min-768x874.webp" alt="Spiced Apple Butter Loaf">
+            <div class="pastry-type">
+                <p>
+                    Кекс:
+                </p>
+                <p>
+                    З пряним яблучним маслом
+                </p>
+            </div>
+            <div class="calories">
+                256
+            </div>
+        </div>
+        <div class="card rolls">
+            <img src="https://www.rhubarbandlavender.com/wp-content/uploads/2025/11/IMG_3779-min-768x925.webp" alt="Chestnut Cinnamon Rolls">
+            <div class="pastry-type">
+                <p>
+                    Булочки:
+                </p>
+                <p>
+                    Каштанові з корицею
+                </p>
+            </div>
+            <div class="calories">
+                350
+            </div>
+        </div>
+        <div class="card rolls">
+            <img src="https://www.rhubarbandlavender.com/wp-content/uploads/2026/09/IMG_6735-768x768.jpg" alt="Maple Pumpkin Spice Cinnamon Rolls">
+            <div class="pastry-type">
+                <p>
+                    Булочки:
+                </p>
+                <p>
+                    Гарбузові з кленом і корицею
+                </p>
+            </div>
+            <div class="calories">
+                522
+            </div>
+        </div>
+        <div class="card cake">
+            <img src="https://www.rhubarbandlavender.com/wp-content/uploads/2026/01/IMG_4112-1-768x822.webp" alt="Ginger, Pear, and Rye Cake">
+            <div class="pastry-type">
+                <p>
+                    Торт:
+                </p>
+                <p>
+                    Імбир, груша й жито
+                </p>
+            </div>
+            <div class="calories">
+                320
+            </div>
+        </div>
+        <div class="card pie">
+            <img src="https://www.rhubarbandlavender.com/wp-content/uploads/2025/08/IMG_2693-768x900.webp" alt="Strawberries and Cream Pie">
+            <div class="pastry-type">
+                <p>
+                    Пиріг:
+                </p>
+                <p>
+                    Полуниця з вершками
+                </p>
+            </div>
+            <div class="calories">
+                412
+            </div>
+        </div>
+    </main>
+    <footer>
+        <p id="contacts">Контакти:</p>
+        <a href="mailto:pastriesnbake@pnb.ua"><p id="email">pastriesnbake@pnb.ua</p></a>
+        <p id="copyright">© 2026 Pastries&Bakery</p>
+    </footer>
+</body>
+</html>
